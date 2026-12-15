@@ -2,7 +2,7 @@
 title: "Dikişe Veda: Sümüklü Böcekten İlham Alan Yapıştırıcı"
 date: 2022-03-13
 description: "Yaraları iyileştiren süper güçlü cerrahi yapıştırıcı"
-image: "../alacahoyuk-mezarlar.jpg"
+image: "../sumuklu-bocek-yapistirici-jel.jpg"
 tags: ["biyomimikri", "hidrojel", "cerrahi yapıştırıcı", "yara iyileşmesi", "biyomalzemeler"]
 ---
 
