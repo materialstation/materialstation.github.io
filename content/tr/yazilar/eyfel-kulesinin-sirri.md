@@ -2,7 +2,7 @@
 title: "Eyfel Kulesi'nin Sırrı: Uyluk Kemiği"
 date: 2022-01-22
 description: "Aşamalı gözenekli malzemeler"
-image: "../kemik-gozenek-katmanlari.png"
+image: "../kemik-katmanlari-cizim.png"
 tags: ["hiyerarşik yapı", "gözenekli malzemeler", "kemik", "Eyfel Kulesi", "biyomimikri"]
 ---
 
@@ -38,7 +38,7 @@ Boyundan büyük yükleri taşımayı seven bir karınca, isterse bu aşamalı, 
 Kemikteki en büyük porlar aşağı yukarı bir milimetre boyutundadır; yani küçük bir karıncanın boyu bu porların ancak birkaç katıdır. En küçük porların ise karıncanın boyundan yaklaşık bir milyon kat daha küçük, yani nanometre boyutlarında olduğunu söylersem, sizi şaşırtmış olmam umarım!
 
 <figure class="diagram" style="max-width:620px;margin-left:auto;margin-right:auto">
-  <img src="../kemik-gozenek-katmanlari.png" alt="Uyluk kemiği çizimi; yanında dıştan içe doğru porları büyüyen üç kemik katmanı, altında bir karınca ve sağda kemiğin kesitinden bir parça">
+  <img src="../kemik-katmanlari-cizim.png" alt="Uyluk kemiği çizimi; yanında dıştan içe doğru porları büyüyen üç kemik katmanı, altında bir karınca ve sağda kemiğin kesitinden bir parça">
   <figcaption>Kemiğin aşamalı gözenekli yapısı: dıştan içe doğru porlar büyür. <span style="display:block;margin-top:4px;font-size:.9em;opacity:.8">Çizim: Malzeme İstasyonu</span></figcaption>
 </figure>
 
